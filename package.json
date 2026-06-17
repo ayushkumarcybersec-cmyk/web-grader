@@ -1,0 +1,26 @@
+{
+  "name": "aegis-web-grader",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aegis — a live web security posture grader. Enter a URL and get a graded report of HTTP security headers, TLS, cookies, and information-disclosure hygiene, plus an AI-written internal remediation report.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "scan": "tsx --env-file-if-exists=.env scripts/test-scan.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "next": "^14.2.18",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
